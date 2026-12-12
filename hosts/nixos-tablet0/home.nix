@@ -7,6 +7,7 @@ let
       nushell.enable = true;
       rust.enable = true;
       toml.enable = true;
+      typst.enable = true;
     };
   };
 in
