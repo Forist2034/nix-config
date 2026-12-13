@@ -94,7 +94,19 @@ in
           {
             configPath = "${args.config.xdg.configHome}/mozilla/firefox";
 
-            nativeMessagingHosts = [ utils.browser-utils.ext ];
+            nativeMessagingHosts = [
+              # FIXME: use upstream when fixed
+              (utils.browser-utils.ext.overrideAttrs (
+                finalAttrs: prevAttrs: {
+                  nativeBuildInputs = prevAttrs.nativeBuildInputs ++ [
+                    pkgs.pkg-config
+                  ];
+                  buildInputs = prevAttrs.buildInputs ++ [
+                    pkgs.zstd
+                  ];
+                }
+              ))
+            ];
 
             profiles.default = lib.mkMerge [
               config.profiles.default

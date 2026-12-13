@@ -60,8 +60,7 @@ in
                 nixpkgs.enable = local-lib.options.mkDisableOption "Nixpkgs manual";
                 nixos.enable = local-lib.options.mkDisableOption "Nixos manual";
                 home-manager.enable = local-lib.options.mkDisableOption "Home Manager doc";
-                # FIXME: fix doc build
-                nixvim.enable = lib.mkEnableOption "Nixvim doc";
+                nixvim.enable = local-lib.options.mkDisableOption "Nixvim doc";
                 microvm.enable = local-lib.options.mkDisableOption "Microvm.nix doc";
               };
               search.enable = local-lib.options.mkDisableOption "Nix search engines";

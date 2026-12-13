@@ -53,7 +53,7 @@
   #    "zswap.max_pool_percent=48"
   #  ];
 
-  environment.systemPackages = [ pkgs.fscrypt-experimental ];
+  environment.systemPackages = [ pkgs.fscrypt ];
   environment.etc."fscrypt.conf".text = builtins.toJSON {
     allow_cross_user_metadata = false;
     hash_costs = {

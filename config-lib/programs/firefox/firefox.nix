@@ -47,8 +47,8 @@
                 let
                   extension = pkgs.fetchurl {
                     # UPDATE
-                    url = "https://addons.mozilla.org/firefox/downloads/file/4733069/multi_account_containers-8.3.7.xpi";
-                    hash = "sha256-f29e97EG0z0bmdLF5TogZdB/eEsYUv6bn3g5TptAUWU=";
+                    url = "https://addons.mozilla.org/firefox/downloads/file/5272233/multi_account_containers-8.4.1.xpi";
+                    hash = "sha256-CV2dRwFYwsCWOLRg3uD8pEibnkf1EuoWjZSY+WTHm2Q=";
                   };
                 in
                 {

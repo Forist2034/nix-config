@@ -1,17 +1,17 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     impermanence.url = "github:nix-community/impermanence";
 
     nixvim = {
-      url = "github:nix-community/nixvim/nixos-26.05";
+      url = "github:nix-community/nixvim/nixos-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -31,7 +31,12 @@
     };
 
     browser-utils = {
-      url = "github:Forist2034/browser-utils";
+      type = "github";
+      owner = "Forist2034";
+      repo = "browser-utils";
+      # FIXME: fix compilation errors
+      rev = "2e1e71820ef58bd3512fcd833eedd2390aa30597";
+
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
